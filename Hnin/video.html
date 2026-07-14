@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You ❤️</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial,sans-serif;
+        }
+
+        body{
+            background:#000;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            overflow:hidden;
+        }
+
+        .video-box{
+            width:90%;
+            max-width:420px;
+            border-radius:20px;
+            overflow:hidden;
+            box-shadow:0 0 35px rgba(255,0,100,.5);
+            position:relative;
+        }
+
+        video{
+            width:100%;
+            display:block;
+        }
+
+        .title{
+            position:absolute;
+            top:15px;
+            width:100%;
+            text-align:center;
+            color:#fff;
+            font-size:22px;
+            font-weight:bold;
+            text-shadow:0 0 10px #ff4d94;
+        }
+
+        .footer{
+            position:absolute;
+            bottom:15px;
+            width:100%;
+            text-align:center;
+            color:white;
+            font-size:16px;
+            text-shadow:0 0 8px #ff66b3;
+        }
+    </style>
+</head>
+<body>
+
+<div class="video-box">
+
+    <div class="title">
+        ❤️ Just For You ❤️
+    </div>
+
+    <video controls autoplay muted loop>
+        <source src="girlfriend/22.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <div class="footer">
+        Happy 4years Anniversary  🌸
+    </div>
+
+</div>
+
+</body>
+</html>
